@@ -92,14 +92,6 @@ google.png
 
 The QR code image will be saved in the current working directory.
 
-## 📸 Project Screenshots
-
-### Generated QR Code
-
-![Generated QR Code](screenshots/qr-code-output.png)
-
-*Example of a QR code generated using this project.*
-
 ## 🔄 Working Process
 
 1. Start the Python application.
@@ -139,9 +131,9 @@ Contributions, suggestions, and improvements are welcome.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Sarthak Tehare **
 
-GitHub: https://github.com/your-username
+GitHub: [https://github.com/your-username](https://github.com/sarthaktehare-dev)
 
 ## 📄 License
 
